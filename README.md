@@ -1,4 +1,4 @@
-<!-- nome: Jully Kaylane Furtado Soares
+nome: Jully Kaylane Furtado Soares
 matrícula: 20240005395
 
 #Funcionamnto de um estacionamento totativo
@@ -82,4 +82,4 @@ Tipo de veiculo: Carro
 Tempo de permanencia: 7.00
 Valor base: 35.00
 Desconto: -3.50
-Valor final: 31.50 -->
+Valor final: 31.50
